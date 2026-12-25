@@ -3,6 +3,6 @@ pandas
 numpy
 plotly
 scikit-learn
-fdpf
+fpdf
 requests
 joblib
